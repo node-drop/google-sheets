@@ -1,0 +1,30 @@
+{
+  "name": "google-sheets",
+  "version": "1.0.0",
+  "description": "Google Sheets integration node for Node-Drop - Read, write, and manage spreadsheet data",
+  "main": "index.js",
+  "author": "",
+  "keywords": [
+    "nodeDrop",
+    "nd-node",
+    "workflow",
+    "automation",
+    "google-sheets",
+    "google",
+    "sheets",
+    "spreadsheet",
+    "data"
+  ],
+  "scripts": {},
+  "nodes": [
+    "nodes/GoogleSheets.node.js"
+  ],
+  "dependencies": {
+    "@types/node": "^20.0.0",
+    "googleapis": "^128.0.0",
+    "form-data": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
